@@ -50,6 +50,12 @@ def test_root_health_state_gpio_and_docs(client: TestClient):
     assert body["simulation_task_enabled"] is False
     assert body["uptime_sec"] >= 0
 
+    # Алиас /health для внешних систем проверки доступности.
+    health_alias = client.get("/health")
+    assert health_alias.status_code == 200
+    assert health_alias.json()["status"] == "ok"
+    assert health_alias.json()["version"] == "1.0.0"
+
     state_response = client.get("/api/v1/state")
     assert state_response.status_code == 200
     state = state_response.json()

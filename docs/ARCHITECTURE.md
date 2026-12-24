@@ -189,6 +189,8 @@ T_target    = T_env + (1.0 при включённой лампе)       (°C)
 | `POST /api/v1/simulation/sensors` | `SensorSimulationUpdate` | `SystemState` |
 | `POST /api/v1/simulation/reset` | — | `SystemState` |
 
+Вне префикса доступен алиас `GET /health` → тот же `HealthResponse` (для внешних health-check инструментов, опрашивающих корень `/health`).
+
 Ограничения query-параметров: `measurements.limit` 1…1000, `watering-events.limit` 1…200, `gpio.log_limit` 0…1000. `since` — ISO 8601; наивное время трактуется как UTC. Измерения возвращаются в хронологическом порядке (старые → новые), события полива — новые → старые.
 
 ### 5.2. Пример `GET /api/v1/state`

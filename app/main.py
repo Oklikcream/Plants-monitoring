@@ -136,6 +136,12 @@ def create_app(config: Optional[AppConfig] = None) -> FastAPI:
             "health": "/api/v1/health",
         }
 
+    # Совместимость с внешними health-check инструментами, которые обращаются
+    # к корню /health, а не к /api/v1/health.
+    @app.get("/health", response_model=HealthResponse, include_in_schema=False)
+    def health_alias(system: PlantSystem = Depends(get_system)) -> HealthResponse:
+        return system.health()
+
     api = APIRouter(prefix="/api/v1")
 
     # ------------------------------------------------------------------ сервис
