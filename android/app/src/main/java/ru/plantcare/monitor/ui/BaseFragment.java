@@ -9,6 +9,8 @@ import androidx.fragment.app.Fragment;
 
 import com.google.android.material.snackbar.Snackbar;
 
+import ru.plantcare.monitor.R;
+
 /** Базовый фрагмент с периодическим опросом сервера и показом сообщений. */
 public abstract class BaseFragment extends Fragment {
     protected final Handler pollHandler = new Handler(Looper.getMainLooper());
@@ -49,7 +51,15 @@ public abstract class BaseFragment extends Fragment {
     protected void showSnack(String message) {
         View view = getView();
         if (view != null && isAdded()) {
-            Snackbar.make(view, message, Snackbar.LENGTH_LONG).show();
+            Snackbar snackbar = Snackbar.make(view, message, Snackbar.LENGTH_LONG);
+            // Показываем плашку НАД нижним меню, а не поверх него.
+            if (getActivity() != null) {
+                View bottomNav = getActivity().findViewById(R.id.bottom_nav);
+                if (bottomNav != null) {
+                    snackbar.setAnchorView(bottomNav);
+                }
+            }
+            snackbar.show();
         }
     }
 }
