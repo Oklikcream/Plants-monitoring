@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "timestamp": "2026-12-24T19:46:28.752000Z",
+      "soil_moisture": 55.0,
+      "temperature": 23.5,
+      "light": 650.0,
+      "pump_on": false,
+      "grow_light_on": false,
+      "fan_on": false
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-12-24T19:46:28.785000Z",
+      "soil_moisture": 34.98,
+      "temperature": 23.48,
+      "light": 634.38,
+      "pump_on": true,
+      "grow_light_on": false,
+      "fan_on": false
+    }
+  ],
+  "count": 2
+}

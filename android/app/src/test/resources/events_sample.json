@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "started_at": "2026-12-24T19:46:28.773000Z",
+      "ended_at": null,
+      "duration_sec": null,
+      "trigger": "auto",
+      "status": "active",
+      "stop_reason": null,
+      "moisture_before": 30.0,
+      "moisture_after": null,
+      "volume_ml": null,
+      "max_duration_sec": 20.0
+    }
+  ],
+  "count": 1
+}

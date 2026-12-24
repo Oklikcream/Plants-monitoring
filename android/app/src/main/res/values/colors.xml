@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1F6F43</color>
+    <color name="primary_dark">#12472B</color>
+    <color name="primary_container">#D5F0DE</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#0B3B22</color>
+
+    <color name="secondary">#1E6FA8</color>
+    <color name="secondary_container">#D5F0DE</color>
+    <color name="on_secondary_container">#0B3B22</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="tertiary">#B26A00</color>
+    <color name="tertiary_container">#FFE8C2</color>
+    <color name="on_tertiary_container">#4A2A00</color>
+
+    <color name="error">#B3261E</color>
+    <color name="error_container">#FDE3E0</color>
+    <color name="on_error_container">#6B1712</color>
+
+    <color name="background">#F4F8F3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#E9F0E8</color>
+    <color name="outline">#DCE7DC</color>
+    <color name="outline_strong">#B7C7B9</color>
+
+    <color name="text_primary">#17251A</color>
+    <color name="text_secondary">#58695C</color>
+    <color name="text_tertiary">#7D8C80</color>
+
+    <color name="water">#1E88E5</color>
+    <color name="water_container">#E1F0FF</color>
+    <color name="temperature">#E8730C</color>
+    <color name="temperature_container">#FFF0DF</color>
+    <color name="light">#D99A00</color>
+    <color name="light_container">#FFF6D9</color>
+
+    <color name="success">#2E7D4F</color>
+    <color name="success_container">#DDF3E5</color>
+    <color name="warning">#B26A00</color>
+    <color name="warning_container">#FFEFD2</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_90">#E6FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="divider">#E3EBE3</color>
+</resources>

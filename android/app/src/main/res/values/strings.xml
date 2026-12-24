@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PlantCare</string>
+
+    <!-- Навигация -->
+    <string name="nav_dashboard">Мониторинг</string>
+    <string name="nav_control">Полив</string>
+    <string name="nav_history">История</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Мониторинг -->
+    <string name="dashboard_title">Мониторинг</string>
+    <string name="dashboard_subtitle">Состояние растения в реальном времени</string>
+    <string name="status_online">Онлайн</string>
+    <string name="status_offline">Нет связи</string>
+    <string name="last_updated_default">Обновление…</string>
+    <string name="retry">Повторить</string>
+    <string name="error_connection_title">Нет связи с сервером</string>
+    <string name="hero_title">Состояние растения</string>
+    <string name="hero_ok">Всё в норме</string>
+    <string name="hero_watering">Идёт полив</string>
+    <string name="hero_attention">Требует внимания</string>
+    <string name="hero_hint_ok">Параметры в оптимальных пределах</string>
+    <string name="section_indicators">Показатели</string>
+    <string name="moisture_title">Влажность почвы</string>
+    <string name="moisture_default">55%</string>
+    <string name="moisture_status_default">Влажность в норме</string>
+    <string name="moisture_low_default">Порог полива: 35%</string>
+    <string name="moisture_high_default">Цель: 65%</string>
+    <string name="temperature_title">Температура</string>
+    <string name="temperature_default">23.5 °C</string>
+    <string name="temperature_status_default">Комфортно</string>
+    <string name="light_title">Освещённость</string>
+    <string name="light_default">650 лк</string>
+    <string name="light_status_default">Оптимально</string>
+    <string name="section_devices">Оборудование</string>
+    <string name="device_pump">Насос</string>
+    <string name="device_lamp">Фитолампа</string>
+    <string name="device_fan">Вентилятор</string>
+    <string name="device_off">Выключен</string>
+    <string name="device_lamp_off">Выключена</string>
+    <string name="device_on">Включён</string>
+    <string name="device_lamp_on">Включена</string>
+    <string name="pump_summary_default">Автополив включён · насос ожидает сигнала</string>
+    <string name="demo_title">Демонстрация датчиков</string>
+    <string name="demo_subtitle">Измените влажность, температуру или свет и проверьте реакцию системы</string>
+    <string name="demo_sim_time_default">Виртуальное время: 09:00</string>
+    <string name="demo_button">Изменить</string>
+
+    <!-- Управление поливом -->
+    <string name="control_title">Управление поливом</string>
+    <string name="control_subtitle">Ручной и автоматический режимы</string>
+    <string name="control_moisture_now">Влажность почвы сейчас</string>
+    <string name="control_moisture_default">55%</string>
+    <string name="control_moisture_hint_default">Влажность в норме</string>
+    <string name="control_auto_label">Автополив</string>
+    <string name="auto_on">Включён</string>
+    <string name="auto_off">Выключен</string>
+    <string name="manual_title">Ручной полив</string>
+    <string name="pump_off_state">Насос выключен</string>
+    <string name="manual_duration_title">Длительность полива</string>
+    <string name="duration_5">5 с</string>
+    <string name="duration_10">10 с</string>
+    <string name="duration_20">20 с</string>
+    <string name="duration_30">30 с</string>
+    <string name="start_watering">Запустить полив</string>
+    <string name="stop_watering">Стоп</string>
+    <string name="auto_watering_title">Автоматический полив</string>
+    <string name="auto_watering_subtitle">Полив по порогам влажности почвы</string>
+    <string name="auto_summary_default">Включение ниже 35% · отключение при 65% · максимум 20 с · пауза 20 с</string>
+    <string name="edit_params">Изменить параметры</string>
+    <string name="climate_title">Климат-контроль</string>
+    <string name="climate_mode_auto">Автоклимат включён: лампа и вентилятор управляются автоматически</string>
+    <string name="climate_mode_manual">Ручное управление: автоклимат выключен в настройках</string>
+    <string name="lamp_name">Фитолампа</string>
+    <string name="lamp_subtitle">Дополнительное освещение</string>
+    <string name="fan_name">Вентилятор</string>
+    <string name="fan_subtitle">Охлаждение при перегреве</string>
+
+    <!-- История -->
+    <string name="history_title">История</string>
+    <string name="history_subtitle">Графики показаний и журнал поливов</string>
+    <string name="history_tab_sensors">Показания</string>
+    <string name="history_tab_watering">Поливы</string>
+    <string name="metric_moisture">Влажность</string>
+    <string name="metric_temperature">Температура</string>
+    <string name="metric_light">Свет</string>
+    <string name="stat_min">Минимум</string>
+    <string name="stat_avg">Среднее</string>
+    <string name="stat_max">Максимум</string>
+    <string name="stat_placeholder">—</string>
+    <string name="recent_measurements">Последние измерения</string>
+    <string name="measurements_empty">Измерений пока нет. Они появятся через несколько секунд после запуска сервера.</string>
+    <string name="watering_empty">Поливов пока не было. Запустите полив вручную или дождитесь срабатывания автоматики.</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_subtitle">Подключение к серверу и параметры автоматики</string>
+    <string name="server_title">Сервер PlantCare</string>
+    <string name="server_url_hint">Адрес сервера</string>
+    <string name="server_url_help">Эмулятор Android: http://10.0.2.2:8000. Телефон: IP компьютера в локальной сети, например http://192.168.1.10:8000</string>
+    <string name="test_connection">Проверить</string>
+    <string name="save_url">Сохранить адрес</string>
+    <string name="connection_not_tested">Подключение не проверялось</string>
+    <string name="watering_settings_title">Автоматический полив</string>
+    <string name="watering_settings_subtitle">Пороги влажности почвы, длительность и пауза</string>
+    <string name="low_label_default">Порог включения полива: 35%</string>
+    <string name="high_label_default">Порог отключения полива: 65%</string>
+    <string name="max_duration_label_default">Максимальная длительность полива: 20 с</string>
+    <string name="cooldown_label_default">Пауза после полива: 20 с</string>
+    <string name="climate_settings_title">Автоклимат</string>
+    <string name="climate_settings_subtitle">Фитолампа и вентилятор</string>
+    <string name="auto_climate_switch">Автоматический климат-контроль</string>
+    <string name="light_low_label_default">Лампа: включать ниже 250 лк</string>
+    <string name="light_high_label_default">Лампа: выключать выше 450 лк</string>
+    <string name="temp_low_label_default">Вентилятор: выключать ниже 24 °C</string>
+    <string name="temp_high_label_default">Вентилятор: включать выше 28 °C</string>
+    <string name="climate_note">Фитолампа включается при освещённости ниже нижнего порога и выключается при превышении верхнего. Вентилятор включается при температуре выше верхнего порога и выключается ниже нижнего.</string>
+    <string name="save_settings">Сохранить настройки</string>
+    <string name="reset_defaults">Сбросить к значениям по умолчанию</string>
+
+    <!-- Диалог демонстрации датчиков -->
+    <string name="dialog_title">Показания датчиков</string>
+    <string name="dialog_description">Задайте новые значения виртуальных датчиков. После применения система отреагирует по текущим правилам автоматики.</string>
+    <string name="dialog_moisture_label">Влажность почвы: 55%</string>
+    <string name="dialog_temperature_label">Температура: 23.5 °C</string>
+    <string name="dialog_light_label">Освещённость: 650 лк</string>
+    <string name="apply">Применить</string>
+    <string name="reset_simulation">Сбросить симуляцию</string>
+    <string name="cancel">Отмена</string>
+</resources>

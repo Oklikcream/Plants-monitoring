@@ -1,0 +1,9 @@
+{
+  "status": "ok",
+  "service": "PlantCare API",
+  "version": "1.0.0",
+  "api_version": "v1",
+  "server_time": "2026-12-24T19:46:28.806456Z",
+  "uptime_sec": 0.05,
+  "simulation_task_enabled": false
+}

@@ -1,0 +1,136 @@
+{
+  "timestamp": "2026-12-24T19:46:28.794994Z",
+  "sensors": {
+    "soil_moisture": 37.47,
+    "temperature": 23.43,
+    "light": 629.27,
+    "timestamp": "2026-12-24T19:46:28.794994Z"
+  },
+  "pump": {
+    "on": true,
+    "source": "auto",
+    "elapsed_sec": 3.0,
+    "remaining_sec": 17.0,
+    "duration_limit_sec": 20.0,
+    "flow_ml_per_sec": 40.0,
+    "started_at": "2026-12-24T19:46:28.773488Z"
+  },
+  "devices": {
+    "pump": {
+      "on": true,
+      "pin": 17,
+      "auto_controlled": true
+    },
+    "grow_light": {
+      "on": false,
+      "pin": 27,
+      "auto_controlled": true
+    },
+    "fan": {
+      "on": false,
+      "pin": 22,
+      "auto_controlled": true
+    }
+  },
+  "auto": {
+    "watering_enabled": true,
+    "climate_enabled": true,
+    "watering_phase": "watering",
+    "cooldown_remaining_sec": 0.0,
+    "last_watering_end": null
+  },
+  "plant": {
+    "overall": "watering",
+    "moisture": "optimal",
+    "temperature": "comfortable",
+    "light": "optimal"
+  },
+  "settings": {
+    "auto_watering_enabled": true,
+    "moisture_low_threshold": 35.0,
+    "moisture_high_threshold": 65.0,
+    "max_watering_duration_sec": 20,
+    "watering_cooldown_sec": 20,
+    "auto_climate_enabled": true,
+    "light_low_threshold": 250.0,
+    "light_high_threshold": 450.0,
+    "temperature_low_threshold": 24.0,
+    "temperature_high_threshold": 28.0
+  },
+  "simulation": {
+    "sim_time": "09:00",
+    "day_period": "day",
+    "tick_interval_sec": 1.0,
+    "measurement_interval_sec": 2.0,
+    "moisture_gain_per_sec": 2.5,
+    "pump_flow_ml_per_sec": 40.0
+  },
+  "gpio": [
+    {
+      "pin": 0,
+      "name": "soil_moisture",
+      "mode": "input",
+      "digital": 0,
+      "analog": 0.374691,
+      "analog_raw": 383,
+      "pwm_duty": 0.0,
+      "pwm_frequency_hz": 1000.0,
+      "last_changed": "2026-12-24T19:46:28.792782Z"
+    },
+    {
+      "pin": 1,
+      "name": "temperature",
+      "mode": "input",
+      "digital": 1,
+      "analog": 0.557243,
+      "analog_raw": 570,
+      "pwm_duty": 0.0,
+      "pwm_frequency_hz": 1000.0,
+      "last_changed": "2026-12-24T19:46:28.792785Z"
+    },
+    {
+      "pin": 2,
+      "name": "light",
+      "mode": "input",
+      "digital": 0,
+      "analog": 0.314637,
+      "analog_raw": 322,
+      "pwm_duty": 0.0,
+      "pwm_frequency_hz": 1000.0,
+      "last_changed": "2026-12-24T19:46:28.792786Z"
+    },
+    {
+      "pin": 17,
+      "name": "pump",
+      "mode": "output",
+      "digital": 1,
+      "analog": 0.0,
+      "analog_raw": 0,
+      "pwm_duty": 0.0,
+      "pwm_frequency_hz": 1000.0,
+      "last_changed": "2026-12-24T19:46:28.773517Z"
+    },
+    {
+      "pin": 22,
+      "name": "fan",
+      "mode": "output",
+      "digital": 0,
+      "analog": 0.0,
+      "analog_raw": 0,
+      "pwm_duty": 0.0,
+      "pwm_frequency_hz": 1000.0,
+      "last_changed": "2026-12-24T19:46:28.752205Z"
+    },
+    {
+      "pin": 27,
+      "name": "grow_light",
+      "mode": "output",
+      "digital": 0,
+      "analog": 0.0,
+      "analog_raw": 0,
+      "pwm_duty": 0.0,
+      "pwm_frequency_hz": 1000.0,
+      "last_changed": "2026-12-24T19:46:28.752183Z"
+    }
+  ]
+}

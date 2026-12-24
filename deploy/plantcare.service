@@ -1,0 +1,30 @@
+[Unit]
+Description=PlantCare — мониторинг растений и автополив (FastAPI)
+Documentation=file:///opt/plantcare/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=plantcare
+Group=plantcare
+WorkingDirectory=/opt/plantcare
+Environment=PLANT_DB_PATH=/var/lib/plantcare/plant_monitor.db
+Environment=PLANT_HOST=0.0.0.0
+Environment=PLANT_PORT=8000
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/plantcare/.venv/bin/python /opt/plantcare/run.py --host 0.0.0.0 --port 8000
+Restart=on-failure
+RestartSec=3
+# Насос должен гарантированно выключаться при остановке службы.
+KillSignal=SIGINT
+TimeoutStopSec=15
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/var/lib/plantcare
+
+[Install]
+WantedBy=multi-user.target

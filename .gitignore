@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Данные приложения
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.sqlite*
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.apk
+*.aab
+!artifacts/PlantCare-debug.apk
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
